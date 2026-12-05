@@ -3,7 +3,8 @@
 ### Hi there 👋
 
 - 🔭 I’m currently working on ... <br>
-blockchains, smart contracts, javascript libraries, rust
+blockchains, smart contracts, javascript libraries, rust <br>
+[hyuskui/ui](https://ui.hyuskui.com) — native components for GPUI, the GPU-accelerated Rust UI framework
 - 🌱 I’m currently learning ...<br>
 EVM
 - 👯 I’m looking to collaborate on ... <br>
